@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { BrandLogo } from "@/components/site/BrandLogo";
 import {
   Phone, CalendarDays, ArrowRight, PlusCircle, Stethoscope, Baby, Syringe,
   Clock, MapPin, MessageCircle, ChevronLeft, ChevronRight, Users, Monitor, HeartHandshake,
@@ -48,18 +49,7 @@ const Eyebrow = ({ children, light }: { children: React.ReactNode; light?: boole
 
 
 
-const Logo = ({ light }: { light?: boolean }) => { const tr = useTr(); return (
-  <div className="flex items-center gap-2">
-    <div className={`grid h-10 w-10 place-items-center rounded-full border-2 ${light ? "border-navy-foreground" : "border-brand-green"}`}>
-      <PlusCircle className={`h-6 w-6 ${light ? "text-navy-foreground" : "text-brand-green"}`} />
-    </div>
-    <div className="leading-tight">
-      <div className={`text-lg font-extrabold ${light ? "text-navy-foreground" : "text-navy"}`}>SOLUMED</div>
-      <div className={`text-xs ${light ? "text-navy-foreground/80" : "text-navy"}`}>Polyclinique Solumed</div>
-      <div className={`text-[9px] ${light ? "text-navy-foreground/60" : "text-muted-foreground"}`}>{tr("Soins pour une vie meilleure")}</div>
-    </div>
-  </div>
-); };
+const Logo = ({ light }: { light?: boolean }) => <BrandLogo light={!!light} link={false} />;
 const specialties = [
   { icon: Stethoscope, t: "Médecine générale", d: "Suivi médical pour tous les âges.", slug: "medecine-generale", img: spGen },
   { icon: Heart, t: "Cardiologie", d: "Un cœur en bonne santé, une vie meilleure.", slug: "cardiologie", img: spCardio },
