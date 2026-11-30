@@ -1,0 +1,3 @@
+- [x] Ajouter la page « Nos équipements », ses filtres et ses accès.
+- [x] Ajouter les animations globales et les effets adaptés aux pages existantes.
+- [x] Vérifier le parcours à 375, 768 et 1440 px.
