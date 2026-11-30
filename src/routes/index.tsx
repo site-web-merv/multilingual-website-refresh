@@ -26,7 +26,7 @@ function useTr() {
   const { lang } = useLang();
   return (s: string) => (lang === "en" ? EN[s] ?? s : s);
 }
-import directionMap from "@/assets/solumed-direction-map.png.asset.json";
+import directionMap from "@/assets/solumed-direction-map.png";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -223,7 +223,7 @@ function Index() {
         </div>
         <div className="mt-8 grid gap-5 lg:grid-cols-[2fr_1fr]">
           <div className="relative overflow-hidden rounded-xl border bg-background">
-            <img src={directionMap.url} alt={tr("Plan d'accès à la Polyclinique Solumed depuis le Carrefour TKC, Biyem-Assi")} loading="lazy" className="h-auto w-full" />
+            <img src={directionMap} alt={tr("Plan d'accès à la Polyclinique Solumed depuis le Carrefour TKC, Biyem-Assi")} loading="lazy" className="h-auto w-full" />
             <a href="https://maps.app.goo.gl/uvtwHxjVvaJjNvnE6?g_st=aw" target="_blank" rel="noreferrer" aria-label={tr("Ouvrir la Polyclinique La Solumed dans Google Maps")} title={tr("Ouvrir dans Google Maps")} className="absolute cursor-pointer" style={{ left: "30.9%", top: "77.6%", width: "8.7%", height: "14.1%" }} />
           </div>
           <div className="space-y-3">
